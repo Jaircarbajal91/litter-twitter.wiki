@@ -87,87 +87,63 @@
 ### Viewing Comments
 
 * As a logged-in user _or_ logged out user, I want to be able to view comments that a tweet has
-  * When I'm on the `/username/tweet/:id` or on the user's profile page I can click on a tweet so:
+  * When I'm on the `/:username/tweet/:id` or on the user's profile page I can click on a tweet so:
     * I can view that tweet and all of its comments 
 
 ### Updating Comments
 
 * As a logged-in user, I want to be able to edit previous comments I posted 
-  * When I'm on the `/username/tweet/:id` page:
+  * When I'm on the `/:username/tweet/:id` page:
     * I can update the content data I previously input
 
+### Deleting a Comment
 
-### Deleting from my Cart
+* As a logged-in user, I want to be able to delete previous comments I posted
+  * When I'm on the `/:username/tweet/:id` page
+    * I can remove a comment I previously posted from that specific tweet
 
-* As a logged in user, I want to be able to delete the items in my cart
-  * When I'm on the `/cart` page
-    * I can remove items from my cart
-      * So that when I no longer want to buy the product it will no longer be in my shopping cart
+## Likes
 
-### Buying all products in my Cart
+### Like a Tweet
 
-* As a logged in user, I want to be able to buy all products in my shopping cart
-  * When I'm on the `/cart` page
-    * I can purchase all products with one click
-      * So that the cart will be empty
+* As a logged-in user, I want to be able to like a tweet
+  * When I'm on the `/:username` or `/:username/tweet/:id` page:
+    * I should be able to click an icon that will like that comment
+    * This action will update the total amount of likes that a comment has
 
-## Reviews
+### Viewing Likes
 
-### Add a Review to a Product
+* As a logged-in user, I want to be able to view all the likes for a specific tweet
+  * When I'm on the `/:username/likes` or `/:username/tweet/:id` page:
+    * I can view the total amount of likes that should be rendered next to the like icon
+    * I can view all liked tweets on my profile page
 
-* As a logged in user, I want to review an item
-  * When I'm on the `/products/:id` page:
-    * I can add a review
-      * So that I can provide feedback
+### Deleting my like
 
-### Viewing Reviews of one product
+* As a logged-in user, I want to be able to remove my like from a previous post
+  * When I'm on the `/:username/likes` or `/:username/tweet/:id` page:
+    * I can delete a previously posted like
+    * This action should also remove the liked tweet from my profile page
 
-* As a logged in user, I want to be able to view a product's reviews
-  * When I'm on the `/products/:id` page:
-    * I can view the reviews of a product listing
-      * So that I can make an informed choice about purchasing the product
+## Followers
 
-### Viewing Reviews I post
+### Follow a user
 
-* As a logged in user, I want to be able to view all reviews post by myself
-  * When I'm on the `/myreviews` page:
-    * I can view the reviews I post before
-      * So that I can see and get easier access to the reviews I want to delete or update.
+* As a logged-in user, I want to be able to follow another user
+  * When I'm on the /:username page:
+    * I can click the "follow" button that will now allow me to view that person's tweets in my litter feed
+    * This action should update the total amount of followers they have
+    * This action should also notify the user that they have a new follower and show the account
 
-### Updating my Review
+### View all followers
 
-* As a logged in user, I want to be able to edit my review by clicking an Edit button associated with the review on the product page
-  * When I'm on the `/products/:id` page:
-    * I can update my review
-      * So that I can provide updated feedback on the product
+* As a logged-in user, I want to be able to able to view all users that follow me
+  * When I'm on the `/:username/followers` page
+    * I can view all users that are currently following me
+    * I should see whether or not I am also following those users
 
-### Deleting my Review
+### Removing a Follower
 
-* As a logged in user, I want to be able to delete the reviews I've posted
-  * When I'm on the `/products/:id` page
-    * I can delete a previously posted review
-      * So that when I no longer want to give others feedback on the product or made a post in error I can remove it
-
-
-## Search
-
-### Apply searching keywords
-
-* As a logged in _or_ logged out user, I want to be able to apply keyword searching in order to find my ideal products
-  * When I'm able to see the **navigation bar**:
-    * I can type keywords in the nav bar, then press enter or click on the search button
-      * So that I can see all avaliable products based on my keywords on `/search` page
-
-### Apply searching filters
-
-* As a logged in _or_ logged out user, I want to be able to apply filter searching in order to see a product list more fits my requirement
-  * When I'm on the `/search` page
-    * I can click the **all filters** button, and click the filters as I want
-      * So that I can see all avaliable products based on the filters I've chosen
-
-### Apply Sorting rules
-
-* As a logged in _or_ logged out user, I want to be able to change "sort by" rule in order that I'll find my ideal product faster, without a lot of page change and scrolling.
-  * When I'm on the `/search` page
-    * I can click the **Sort by** button, and click the sorting rule I need
-      * So that I can see all avaliable products ordered by the property I'm caring about
+* As a logged-in user, I want to be able to remove a current follower
+  * When I'm on the `/:username/followers` page
+    * I want to be able to stop a follower from following my page and reading all me recent tweets
