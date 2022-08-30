@@ -1,17 +1,17 @@
-# Tweets
+## Tweets
 - Read all tweets
 - Read one tweet
 - Create a tweet
 - Update a tweet
 - Delete a tweet
 
-# Comments
+## Comments
 - Read all tweet comments
 - Post a comment on a tweet (CREATE)
 - Update your comment
 - Delete your comment
 
-# Likes 
+## Likes 
 - Read all likes on a tweet
 - Read all likes on a comment
 - Like a tweet (CREATE)
@@ -19,7 +19,18 @@
 - Delete Tweet like
 - Delete Comment like
 
-# Follower
+## Follower
 - Read how many followers a user has
 - Follow another user (CREATE)
 - Stop following another user (DELETE)
+
+# BONUS FEATURES
+
+## Retweet
+- Retweet a tweet
+- Read the retweeted tweet
+- Delete the Retweet
+
+## Search
+- Get related tweets
+- Filter searched results by people who follow you
