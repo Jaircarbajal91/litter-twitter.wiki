@@ -48,7 +48,7 @@
 ### Reading Tweets
 
 * As a logged-in user, I want to be able to view all recent tweets of other users that I follow
-  * When I'm on the `/:username/tweet/:id` page:
+  * When I'm on the `/:username/tweets/:id` page:
     * I can view the most recently posted tweets
       * So that I can peruse to either add a comment or navigate to that user's profile
 
@@ -65,13 +65,13 @@
 
 ### Updating Tweets
 * As a logged-in user, I want to be able to update a previous Tweet I wrote
-  * When I'm on `/:username/tweet/:id` or finding a previous tweet that was created by me:
+  * When I'm on `/:username/tweets/:id` or finding a previous tweet that was created by me:
   * I can update the content for that tweet.
   * This will also update the "updated_at" data 
 
 ### Deleting Tweets
 * As a logged-in user, I want to be able to delete previous tweets I have created
-  * When I'm on `/:username/tweet/:id` or finding a previous tweet that was created by me:
+  * When I'm on `/:username/tweets/:id` or finding a previous tweet that was created by me:
   * I want to delete the tweet
 
 ## Comments
@@ -79,7 +79,7 @@
 ### Add a comment to a Tweet
 
 * As a logged-in user, I want to add a comment to an existing tweet
-  * When I'm on `/:username/tweet/:id` or finding a previous tweet:
+  * When I'm on `/:username/tweets/:id` or finding a previous tweet:
     * I can add a comment to a Tweet that will render underneath the tweet
     * This will increment the total number of comments that the tweet has
     * This action will also render in the litter feed as the most recent tweet
@@ -87,19 +87,19 @@
 ### Viewing Comments
 
 * As a logged-in user _or_ logged out user, I want to be able to view comments that a tweet has
-  * When I'm on the `/:username/tweet/:id` or on the user's profile page I can click on a tweet so:
+  * When I'm on the `/:username/tweets/:id` or on the user's profile page I can click on a tweet so:
     * I can view that tweet and all of its comments 
 
 ### Updating Comments
 
 * As a logged-in user, I want to be able to edit previous comments I posted 
-  * When I'm on the `/:username/tweet/:id` page:
+  * When I'm on the `/:username/tweets/:id` page:
     * I can update the content data I previously input
 
 ### Deleting a Comment
 
 * As a logged-in user, I want to be able to delete previous comments I posted
-  * When I'm on the `/:username/tweet/:id` page
+  * When I'm on the `/:username/tweets/:id` page
     * I can remove a comment I previously posted from that specific tweet
 
 ## Likes
@@ -107,21 +107,21 @@
 ### Like a Tweet
 
 * As a logged-in user, I want to be able to like a tweet
-  * When I'm on the `/:username` or `/:username/tweet/:id` page:
+  * When I'm on the `/:username` or `/:username/tweets/:id` page:
     * I should be able to click an icon that will like that comment
     * This action will update the total amount of likes that a comment has
 
 ### Viewing Likes
 
 * As a logged-in user, I want to be able to view all the likes for a specific tweet
-  * When I'm on the `/:username/likes` or `/:username/tweet/:id` page:
+  * When I'm on the `/:username/likes` or `/:username/tweets/:id` page:
     * I can view the total amount of likes that should be rendered next to the like icon
     * I can view all liked tweets on my profile page
 
 ### Deleting my like
 
 * As a logged-in user, I want to be able to remove my like from a previous post
-  * When I'm on the `/:username/likes` or `/:username/tweet/:id` page:
+  * When I'm on the `/:username/likes` or `/:username/tweets/:id` page:
     * I can delete a previously posted like
     * This action should also remove the liked tweet from my profile page
 
