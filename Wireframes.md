@@ -1,6 +1,6 @@
 ## Splashpage
 
-<img width="666" alt="Screen Shot 2022-08-30 at 9 02 27 AM" src="https://user-images.githubusercontent.com/28913072/187485907-e3a2828d-2081-4a65-ade7-76a7565317ff.png">
+<img width="1787" alt="Screen Shot 2022-08-31 at 11 05 32 PM" src="https://user-images.githubusercontent.com/28913072/187843400-ec4407a9-f0ad-42f2-ad06-c137ddd27659.png">
 
 ## Home Page
 
