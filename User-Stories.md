@@ -41,9 +41,10 @@
 ### Add a Tweet
 
 * As a logged-in user, I want to post a tweet for others to read.
-  * When I'm on the `/compose/tweet` page:
+  * When I'm on the `/home` page or by clicking the Tweet button:
     * I can post a new tweet.
       * So that others that follow me can read what I just posted.
+      * This tweet will be at the top of the tweets feed.
 
 ### Reading Tweets
 
