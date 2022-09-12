@@ -1,6 +1,6 @@
 ## Tweets
 - Read all tweets
-- Read one tweet
+- Read all user tweets
 - Create a tweet
 - Update a tweet
 - Delete a tweet
