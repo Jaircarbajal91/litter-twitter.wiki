@@ -49,8 +49,8 @@
 ### Reading Tweets
 
 * As a logged-in user, I want to be able to view all recent tweets of other users
-  * When I'm on the `/home` page:
-    * I can view the most recently posted tweets of all users
+  * When I'm on the `/home` page or on /:username page:
+    * I can view the most recently posted tweets of all users or the current profile user
       * So that I can peruse to either add a comment or navigate to that user's profile
       * Tweets are sorted by the most recent created/updated date
 
