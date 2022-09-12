@@ -47,59 +47,67 @@
 
 ### Reading Tweets
 
-* As a logged-in user, I want to be able to view all recent tweets of other users that I follow
-  * When I'm on the `/:username/tweets/:id` page:
-    * I can view the most recently posted tweets
+* As a logged-in user, I want to be able to view all recent tweets of other users
+  * When I'm on the `/home` page:
+    * I can view the most recently posted tweets of all users
       * So that I can peruse to either add a comment or navigate to that user's profile
+      * Tweets are sorted by the most recent created/updated date
 
-* As a logged in _or_ logged out user, I want to be able to navigate to another user profile and view all the tweets that user has posted.
+* As a logged-in user, I want to be able to navigate to another user profile and view all the tweets that user has posted.
   * When I'm on the `/:username` page:
     * I can view the most recent posts that the user has posted.
     * I can also view all the comments that each tweet has.
+    * Tweets are sorted by the most recent created/updated date
 
 ### Posting Tweets
 * As a logged-in user, I want to be able to create a new Tweet
   * When I'm on the `/home` page:
-  * I can post a new tweet, which will render it as the most recent tweet.
-  * Other users, who follow me, will see it as the most recent tweet on their feed
+  * I can post a new tweet, which will render it as the most recent tweet at the top of the tweets feed.
+  * Other users will see it as the most recent tweet on their feed as well.
 
 ### Updating Tweets
 * As a logged-in user, I want to be able to update a previous Tweet I wrote
-  * When I'm on `/:username/tweets/:id` or finding a previous tweet that was created by me:
+  * When I'm on `/tweets/:tweetId` or finding a previous tweet that was created by me:
+  * I will know that the tweet was created by me because it will have an options dropdown menu on the right side of the tweet
   * I can update the content for that tweet.
-  * This will also update the "updated_at" data 
+  * This will also update the created_at data and move that tweet to the top of the tweet feed
 
 ### Deleting Tweets
 * As a logged-in user, I want to be able to delete previous tweets I have created
-  * When I'm on `/:username/tweets/:id` or finding a previous tweet that was created by me:
-  * I want to delete the tweet
+  * When I'm on `/tweets/:tweetId` or finding a previous tweet that was created by me:
+  * I will know that the tweet was created by me because it will have an options dropdown menu on the right side of the tweet
+  * I want to be able to delete that tweet and remove it from the tweet feed
 
 ## Comments
 
 ### Add a comment to a Tweet
 
 * As a logged-in user, I want to add a comment to an existing tweet
-  * When I'm on `/:username/tweets/:id` or finding a previous tweet:
-    * I can add a comment to a Tweet that will render underneath the tweet
+  * When I'm on `/tweets/:tweetId` or by finding a previously created tweet:
+    * I can add a comment to the Tweet that will render underneath the tweet as the most recent comment
     * This will increment the total number of comments that the tweet has
-    * This action will also render in the litter feed as the most recent tweet
+
 
 ### Viewing Comments
 
-* As a logged-in user _or_ logged out user, I want to be able to view comments that a tweet has
-  * When I'm on the `/:username/tweets/:id` or on the user's profile page I can click on a tweet so:
+* As a logged-in user, I want to be able to view comments that a tweet has
+  * When I'm on the `/tweets/:tweetId` or on the user's profile page I can click on a tweet so:
     * I can view that tweet and all of its comments 
 
 ### Updating Comments
 
 * As a logged-in user, I want to be able to edit previous comments I posted 
-  * When I'm on the `/:username/tweets/:id` page:
+  * When I'm on the `/tweets/:tweetId` or on the user's profile page I can click on a tweet so:
+    * There will be a drop-down menu with an update and delete options
     * I can update the content data I previously input
+    * This action will update the comment feed for that tweet and the content for the comment will be updated
+    * The updated comment will be pushed to the top of the list as the most recent comment.
 
 ### Deleting a Comment
 
 * As a logged-in user, I want to be able to delete previous comments I posted
-  * When I'm on the `/:username/tweets/:id` page
+  * When I'm on the `/tweets/:tweetId` or on the user's profile page I can click on a tweet so:
+    * There will be a drop-down menu with an update and delete options
     * I can remove a comment I previously posted from that specific tweet
 
 ## Likes
